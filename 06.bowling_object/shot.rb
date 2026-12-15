@@ -5,11 +5,11 @@ class Shot
     @value = value
   end
 
-  def strike?
+  def strike_mark?
     @value == 'X'
   end
 
   def pins
-    strike? ? 10 : @value.to_i
+    strike_mark? ? 10 : @value.to_i
   end
 end

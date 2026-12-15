@@ -7,10 +7,12 @@ class Frame
     @shots = shots
   end
 
-  attr_reader :shots
+  def shots
+    @shots
+  end
 
   def strike?
-    shots.first.strike?
+    shots.first.strike_mark?
   end
 
   def spare?
